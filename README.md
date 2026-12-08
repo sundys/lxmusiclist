@@ -1,5 +1,5 @@
 # LX Music音源（最新最全）
-下载链接：[https://github.com/sundys/lxmusiclist/releases](https://github.com/app-pop/lxmusic/releases)
+下载链接：[https://github.com/sundys/lxmusiclist/releases](https://github.com/sundys/lxmusiclist/releases)]
 > 音源仅对洛雪音乐最新版有效
 > 建议支持正版
 
@@ -13,7 +13,7 @@
 # LX Music
 - [官网](https://lxmusic.toside.cn/)
 - [Win和Mac下载链接](https://github.com/lyswhut/lx-music-desktop?tab=readme-ov-file#readme)
-- [Android安卓下载链接](https://github.com/lyswhut/lx-music-mobile)
+- [Android安卓下载链接](https://github.com/app-pop/lxmusic/releases)
 - IOS：lxmusic开发者洛雪无痕已经说明软件不支持iphone（ios）手机
 
 # 教程
