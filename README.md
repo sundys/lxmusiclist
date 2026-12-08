@@ -1,5 +1,5 @@
 # LX Music音源（最新最全）
-下载链接：[https://github.com/sundys/lxmusiclist/releases](https://github.com/sundys/lxmusiclist/releases)
+下载链接：[https://github.com/sundys/lxmusiclist/releases](https://github.com/app-pop/lxmusic/releases)
 > 音源仅对洛雪音乐最新版有效
 > 建议支持正版
 
